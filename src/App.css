@@ -1,0 +1,191 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f3f4f6;
+}
+
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:#111827;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.navbar h2{
+  color:white;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+  font-size:18px;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#60a5fa;
+}
+
+/* Container */
+
+.container{
+  padding:40px;
+}
+
+/* Forms */
+
+.form{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  width:350px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom:30px;
+}
+
+/* Inputs */
+
+input{
+  width:100%;
+  padding:12px;
+  margin-bottom:15px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  outline:none;
+  font-size:16px;
+}
+
+/* Buttons */
+
+button{
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+  margin-right:10px;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+/* Dashboard */
+
+.dashboard{
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top:30px;
+}
+
+/* Cards */
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  width:300px;
+  min-height:180px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* Count */
+
+.count{
+  font-size:32px;
+  font-weight:bold;
+  color:#2563eb;
+  margin-top:10px;
+}
+
+/* Layout */
+
+.task-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:25px;
+}
+
+/* Animation */
+
+.form,
+.card{
+  animation:fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+
+}
+
+/* Footer */
+
+.footer{
+  text-align:center;
+  padding:20px;
+  background:#111827;
+  color:white;
+  margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .dashboard{
+    flex-direction:column;
+  }
+
+  .task-list{
+    flex-direction:column;
+  }
+
+  .card{
+    width:100%;
+  }
+
+  .form{
+    width:100%;
+  }
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .nav-links{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+}
